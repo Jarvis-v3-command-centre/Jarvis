@@ -1,0 +1,34 @@
+name: jarvis
+on:
+  schedule:
+    - cron: '0 8 * * *'
+    - cron: '*/10 8-21 * * *'
+    - cron: '30 21 * * *'
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'picks, live, backtest or review'
+        default: 'picks'
+permissions:
+  contents: write
+concurrency:
+  group: jarvis
+  cancel-in-progress: false
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/jarvis.js
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+          SCHEDULE: ${{ github.event.schedule }}
+          TASK: ${{ github.event.inputs.task }}
+      - run: |
+          git config user.name jarvis
+          git config user.email jarvis@users.noreply.github.com
+          git add data
+          git diff --cached --quiet || (git commit -m "jarvis data" && git pull --rebase && git push)
