@@ -1,0 +1,17 @@
+name: apiprobe2
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node apiprobe2.js
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+      - run: |
+          git config user.name jarvis
+          git config user.email jarvis@users.noreply.github.com
+          git add data
+          git diff --cached --quiet || (git commit -m "apiprobe2" && git pull --rebase && git push)
