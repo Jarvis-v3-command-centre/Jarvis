@@ -1,0 +1,171 @@
+{
+ "note": "API-Football test 2: Betway and goal-market odds",
+ "errors": [],
+ "results": [
+  {
+   "bookmaker": "Betway",
+   "id": 24,
+   "date": "2026-12-20",
+   "pages": 1,
+   "fixturesOnPage1": 0,
+   "withGoalsOverUnder": 0,
+   "leaguesOnPage1": []
+  },
+  {
+   "bookmaker": "Betway",
+   "id": 24,
+   "date": "2026-12-21",
+   "pages": 1,
+   "fixturesOnPage1": 0,
+   "withGoalsOverUnder": 0,
+   "leaguesOnPage1": []
+  },
+  {
+   "bookmaker": "Bet365",
+   "id": 8,
+   "date": "2026-12-20",
+   "pages": 42,
+   "fixturesOnPage1": 10,
+   "withGoalsOverUnder": 10,
+   "example": {
+    "league": "Malawi - Super League",
+    "fixtureId": 1538759,
+    "over25": "2.50",
+    "under25": "1.50"
+   },
+   "leaguesOnPage1": [
+    "Malawi - Super League",
+    "Croatia - HNL",
+    "Italy - Serie A",
+    "Netherlands - Eredivisie"
+   ]
+  },
+  {
+   "bookmaker": "Pinnacle",
+   "id": 4,
+   "date": "2026-12-20",
+   "pages": 39,
+   "fixturesOnPage1": 10,
+   "withGoalsOverUnder": 10,
+   "example": {
+    "league": "Croatia - HNL",
+    "fixtureId": 1548582,
+    "over15": "1.19",
+    "over25": "1.62",
+    "under25": "2.30",
+    "under35": "1.52"
+   },
+   "leaguesOnPage1": [
+    "Croatia - HNL",
+    "Italy - Serie A",
+    "Netherlands - Eredivisie"
+   ]
+  },
+  {
+   "bookmaker": "William Hill",
+   "id": 7,
+   "date": "2026-12-20",
+   "pages": 38,
+   "fixturesOnPage1": 10,
+   "withGoalsOverUnder": 0,
+   "leaguesOnPage1": [
+    "Malawi - Super League",
+    "Croatia - HNL",
+    "Italy - Serie A",
+    "Netherlands - Eredivisie"
+   ]
+  },
+  {
+   "bookmaker": "1xBet",
+   "id": 11,
+   "date": "2026-12-20",
+   "pages": 46,
+   "fixturesOnPage1": 10,
+   "withGoalsOverUnder": 10,
+   "example": {
+    "league": "Malawi - Super League",
+    "fixtureId": 1538759,
+    "over15": "1.44",
+    "over25": "2.44",
+    "under25": "1.47",
+    "under35": "1.11"
+   },
+   "leaguesOnPage1": [
+    "Malawi - Super League",
+    "Croatia - HNL",
+    "Italy - Serie A",
+    "Netherlands - Eredivisie"
+   ]
+  },
+  {
+   "bookmaker": "10Bet",
+   "id": 1,
+   "date": "2026-12-20",
+   "pages": 1,
+   "fixturesOnPage1": 0,
+   "withGoalsOverUnder": 0,
+   "leaguesOnPage1": []
+  }
+ ],
+ "betTypes": [
+  "5: Goals Over/Under",
+  "6: Goals Over/Under First Half",
+  "16: Total - Home",
+  "17: Total - Away",
+  "25: Result/Total Goals",
+  "26: Goals Over/Under - Second Half",
+  "38: Exact Goals Number",
+  "40: Home Team Exact Goals Number",
+  "41: Away Team Exact Goals Number",
+  "42: Second Half Exact Goals Number",
+  "45: Corners Over Under",
+  "46: Exact Goals Number - First Half",
+  "49: Total Goals/Both Teams To Score",
+  "51: Halftime Result/Total Goals",
+  "57: Home Corners Over/Under",
+  "58: Away Corners Over/Under",
+  "74: 10 Over/Under",
+  "77: Total Corners (1st Half)",
+  "80: Cards Over/Under",
+  "82: Home Team Total Cards",
+  "83: Away Team Total Cards",
+  "84: Total Corners (3 way) (1st Half)",
+  "85: Total Corners (3 way)",
+  "87: Total ShotOnGoal",
+  "88: Home Total ShotOnGoal"
+ ],
+ "bookmakerIds": {
+  "10Bet": 1,
+  "Marathonbet": 2,
+  "Betfair": 3,
+  "Pinnacle": 4,
+  "SBO": 5,
+  "Bwin": 6,
+  "William Hill": 7,
+  "Bet365": 8,
+  "Dafabet": 9,
+  "Ladbrokes": 10,
+  "1xBet": 11,
+  "BetFred": 12,
+  "188Bet": 13,
+  "Interwetten": 15,
+  "Unibet": 16,
+  "5Dimes": 17,
+  "Intertops": 18,
+  "Bovada": 19,
+  "Betcris": 20,
+  "888Sport": 21,
+  "Tipico": 22,
+  "Sportingbet": 23,
+  "Betway": 24,
+  "Expekt": 25,
+  "Betsson": 26,
+  "NordicBet": 27,
+  "ComeOn": 28,
+  "Netbet": 30,
+  "Betano": 32,
+  "Fonbet": 33,
+  "Superbet": 34,
+  "BetVictor": 36
+ }
+}
