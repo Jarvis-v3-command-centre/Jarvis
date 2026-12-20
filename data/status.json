@@ -2,10 +2,10 @@
  "agents": {
   "a1": {
    "s": "err",
-   "t": "No Gemini model worked. Last message: gemini-2.5-flash-lite: This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
-   "at": "2026-12-19 22:54"
+   "t": "No Gemini model worked. gemini-3.5-flash WITH search -> 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/ [works WITHOUT search] | gemini-3.1-flash-lite WITH search -> 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/ [works WITHOUT search] | gemini-2.5-flash-lite WITH search -> 404 This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lates",
+   "at": "2026-12-20 08:06"
   }
  },
  "active": true,
- "updated": "2026-12-20 00:13"
+ "updated": "2026-12-20 08:06"
 }
