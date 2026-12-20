@@ -1,0 +1,44 @@
+[
+ {
+  "site": "Forebet",
+  "status": 403,
+  "bytes": 5376,
+  "hasKeyword": false,
+  "blocked": true
+ },
+ {
+  "site": "PredictZ",
+  "status": 403,
+  "bytes": 5342,
+  "hasKeyword": true,
+  "blocked": true
+ },
+ {
+  "site": "WinDrawWin",
+  "status": 403,
+  "bytes": 5351,
+  "hasKeyword": true,
+  "blocked": true
+ },
+ {
+  "site": "FootyStats",
+  "status": 403,
+  "bytes": 5317,
+  "hasKeyword": true,
+  "blocked": true
+ },
+ {
+  "site": "Premier Injuries",
+  "status": 403,
+  "bytes": 5359,
+  "hasKeyword": true,
+  "blocked": true
+ },
+ {
+  "site": "Betway SA",
+  "status": 403,
+  "bytes": 4547,
+  "hasKeyword": false,
+  "blocked": true
+ }
+]
