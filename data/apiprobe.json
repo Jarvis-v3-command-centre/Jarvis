@@ -1,0 +1,268 @@
+{
+ "note": "API-Football coverage test",
+ "errors": [],
+ "samples": [
+  {
+   "match": "NEC Nijmegen vs ADO Den Haag",
+   "league": "Netherlands - Eredivisie",
+   "kickoff": "2026-12-20T13:15:00+02:00",
+   "oddsBookmakers": [
+    "William Hill",
+    "Bet365",
+    "Marathonbet",
+    "BetVictor",
+    "Pinnacle",
+    "1xBet"
+   ],
+   "hasBetway": false,
+   "oddsFrom": "William Hill",
+   "odds": {
+    "home": "1.44",
+    "draw": "4.50",
+    "away": "5.50"
+   },
+   "injuriesListed": 7,
+   "injuriesSample": [
+    "NEC Nijmegen: B. Nuytinck (Ankle Injury)",
+    "NEC Nijmegen: P. Sandler (Injury)",
+    "NEC Nijmegen: P. Schuurs (Hamstring Injury)",
+    "NEC Nijmegen: A. Thomas (Disciplinary Reasons)"
+   ],
+   "prediction": {
+    "advice": "Double chance : NEC Nijmegen or draw",
+    "underOver": null,
+    "goals": {
+     "home": "-2.5",
+     "away": "-1.5"
+    },
+    "percent": {
+     "home": "45%",
+     "draw": "45%",
+     "away": "10%"
+    },
+    "homeForm": "60%",
+    "awayForm": "27%"
+   }
+  },
+  {
+   "match": "Fiorentina vs Bologna",
+   "league": "Italy - Serie A",
+   "kickoff": "2026-12-20T13:30:00+02:00",
+   "oddsBookmakers": [
+    "William Hill",
+    "Bet365",
+    "Marathonbet",
+    "BetVictor",
+    "Pinnacle",
+    "1xBet"
+   ],
+   "hasBetway": false,
+   "oddsFrom": "William Hill",
+   "odds": {
+    "home": "2.15",
+    "draw": "3.25",
+    "away": "3.30"
+   },
+   "injuriesListed": 12,
+   "injuriesSample": [
+    "Fiorentina: F. Parisi (Knee Injury - ACL)",
+    "Fiorentina: M. Pongracic (Muscle Injury)",
+    "Fiorentina: R. Sottil (Back Injury)",
+    "Fiorentina: V. Valdepenas (Muscle Injury)"
+   ],
+   "prediction": {
+    "advice": "Double chance : draw or Bologna",
+    "underOver": null,
+    "goals": {
+     "home": "-1.5",
+     "away": "-2.5"
+    },
+    "percent": {
+     "home": "10%",
+     "draw": "45%",
+     "away": "45%"
+    },
+    "homeForm": "27%",
+    "awayForm": "53%"
+   }
+  },
+  {
+   "match": "Stellenbosch vs Mamelodi Sundowns",
+   "league": "South-Africa - Premier Soccer League",
+   "kickoff": "2026-12-20T15:30:00+02:00",
+   "oddsBookmakers": [
+    "William Hill",
+    "Bet365",
+    "Marathonbet",
+    "BetVictor",
+    "Pinnacle",
+    "1xBet"
+   ],
+   "hasBetway": false,
+   "oddsFrom": "William Hill",
+   "odds": {
+    "home": "5.50",
+    "draw": "3.30",
+    "away": "1.67"
+   },
+   "injuriesListed": 0,
+   "injuriesSample": [],
+   "prediction": {
+    "advice": "Winner : Mamelodi Sundowns",
+    "underOver": null,
+    "goals": {
+     "home": "-1.5",
+     "away": "-3.5"
+    },
+    "percent": {
+     "home": "10%",
+     "draw": "45%",
+     "away": "45%"
+    },
+    "homeForm": "53%",
+    "awayForm": "87%"
+   }
+  }
+ ],
+ "date": "2026-12-20",
+ "account": {
+  "plan": "Free",
+  "active": true,
+  "usedToday": 0,
+  "dailyLimit": 100
+ },
+ "bookmakers": {
+  "count": 33,
+  "betwayNames": [
+   "Betway"
+  ],
+  "saBookmakersFound": [
+   "10Bet",
+   "Bet365",
+   "1xBet",
+   "BetFred",
+   "Sportingbet"
+  ],
+  "allNames": [
+   "10Bet",
+   "Marathonbet",
+   "Betfair",
+   "Pinnacle",
+   "SBO",
+   "Bwin",
+   "William Hill",
+   "Bet365",
+   "Dafabet",
+   "Ladbrokes",
+   "1xBet",
+   "BetFred",
+   "188Bet",
+   "Interwetten",
+   "Unibet",
+   "5Dimes",
+   "Intertops",
+   "Bovada",
+   "Betcris",
+   "888Sport",
+   "Tipico",
+   "Sportingbet",
+   "Betway",
+   "Expekt",
+   "Betsson",
+   "NordicBet",
+   "ComeOn",
+   "Netbet",
+   "Betano",
+   "Fonbet",
+   "Superbet",
+   "BetVictor",
+   null
+  ]
+ },
+ "fixturesToday": {
+  "total": 639,
+  "leaguesTop20": [
+   [
+    "Kenya - FKF Premier League",
+    12
+   ],
+   [
+    "France - Coupe de France",
+    11
+   ],
+   [
+    "Ghana - Division One League",
+    11
+   ],
+   [
+    "Turkey - 2. Lig",
+    10
+   ],
+   [
+    "Saudi-Arabia - Division 2",
+    9
+   ],
+   [
+    "Italy - Serie D - Girone E",
+    9
+   ],
+   [
+    "Italy - Serie D - Girone H",
+    9
+   ],
+   [
+    "Italy - Serie D - Girone F",
+    9
+   ],
+   [
+    "Ghana - Premier League",
+    9
+   ],
+   [
+    "Italy - Serie C - Girone A",
+    8
+   ],
+   [
+    "Italy - Serie D - Girone A",
+    8
+   ],
+   [
+    "Italy - Serie D - Girone B",
+    8
+   ],
+   [
+    "Italy - Serie D - Girone C",
+    8
+   ],
+   [
+    "Italy - Serie D - Girone I",
+    8
+   ],
+   [
+    "Italy - Serie D - Girone D",
+    8
+   ],
+   [
+    "Italy - Serie D - Girone G",
+    8
+   ],
+   [
+    "Germany - 2. Frauen Bundesliga",
+    7
+   ],
+   [
+    "Spain - Tercera División RFEF - Group 5",
+    7
+   ],
+   [
+    "Portugal - Campeonato de Portugal Prio - Group B",
+    7
+   ],
+   [
+    "Portugal - Campeonato de Portugal Prio - Group D",
+    7
+   ]
+  ]
+ },
+ "usedAfter": 3
+}
